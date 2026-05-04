@@ -1,0 +1,47 @@
+[
+  {
+    "id": "matis",
+    "num": 1,
+    "name": "Matis",
+    "character": "Max",
+    "makeup_mins": 20,
+    "phone": "Telephone #:",
+    "unavailable": []
+  },
+  {
+    "id": "joe",
+    "num": 2,
+    "name": "Joe",
+    "character": "Ed",
+    "makeup_mins": 30,
+    "phone": "Telephone #:",
+    "unavailable": []
+  },
+  {
+    "id": "charles",
+    "num": 3,
+    "name": "Charles",
+    "character": "Young Max",
+    "makeup_mins": 20,
+    "phone": "Telephone #:",
+    "unavailable": []
+  },
+  {
+    "id": "arthur",
+    "num": 4,
+    "name": "Arthur",
+    "character": "Will",
+    "makeup_mins": 15,
+    "phone": "Telephone #:",
+    "unavailable": []
+  },
+  {
+    "id": "milan",
+    "num": 5,
+    "name": "Milan",
+    "character": "",
+    "makeup_mins": 15,
+    "phone": "Telephone #:",
+    "unavailable": []
+  }
+]

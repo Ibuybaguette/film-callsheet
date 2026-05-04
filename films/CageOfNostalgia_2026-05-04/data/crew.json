@@ -1,0 +1,22 @@
+[
+  { "name": "Soizic Delmotte",            "department": "Production",  "role": "PA off Set",          "call_offset_mins": 0, "phone": "Telephone #:", "email": "soizic.delmotte@eicar.fr" },
+  { "name": "Nicholas Kastensson",        "department": "Production",  "role": "PA on Set",           "call_offset_mins": 0, "phone": "Telephone #:", "email": "nicholas.kastensson@eicar.fr" },
+  { "name": "Daniel Rivline",             "department": "Direction",   "role": "Director",            "call_offset_mins": 0, "phone": "Telephone #:", "email": "daniel.rivline@eicar.fr" },
+  { "name": "Lev Erlikh",                 "department": "Direction",   "role": "1st AD",              "call_offset_mins": 0, "phone": "Telephone #:", "email": "lev.erlikh@eicar.fr" },
+  { "name": "",                           "department": "Direction",   "role": "2nd AD",              "call_offset_mins": 0, "phone": "", "email": "" },
+  { "name": "",                           "department": "Direction",   "role": "Continuity",          "call_offset_mins": 0, "phone": "", "email": "" },
+  { "name": "Indraneel Chowdhury",        "department": "Camera",      "role": "DOP",                 "call_offset_mins": 0, "phone": "Telephone #:", "email": "indraneel.chowdhury@eicar.fr" },
+  { "name": "Indrajeet Choudhary",        "department": "Camera",      "role": "1st AC",              "call_offset_mins": 0, "phone": "Telephone #:", "email": "indrajeetneha.choudhary@eicar.fr" },
+  { "name": "Tatuli",                     "department": "Camera",      "role": "2nd AC",              "call_offset_mins": 0, "phone": "Telephone #:", "email": "" },
+  { "name": "",                           "department": "Camera",      "role": "DIT",                 "call_offset_mins": 0, "phone": "", "email": "" },
+  { "name": "",                           "department": "Camera",      "role": "Set Photographer",    "call_offset_mins": 0, "phone": "", "email": "" },
+  { "name": "Osman Corrales Aponte",      "department": "Electricians","role": "Gaffer",              "call_offset_mins": 0, "phone": "Telephone #:", "email": "osmanalejandro.corralesaponte@eicar.fr" },
+  { "name": "Manit Devlliyal",            "department": "Electricians","role": "Electrician",         "call_offset_mins": 0, "phone": "Telephone #:", "email": "manit.devlliyal@eicar.fr" },
+  { "name": "",                           "department": "GRIPs",       "role": "Best Person",         "call_offset_mins": 0, "phone": "", "email": "" },
+  { "name": "Khurram Rehman",             "department": "Sound",       "role": "Sound Mixer",         "call_offset_mins": 0, "phone": "Telephone #:", "email": "khurram.rehman@eicar.fr" },
+  { "name": "Arda Batki",                 "department": "Sound",       "role": "Boom Operator",       "call_offset_mins": 0, "phone": "Telephone #:", "email": "arda.batki@eicar.fr" },
+  { "name": "Alexandra",                  "department": "Art",         "role": "Production Designer", "call_offset_mins": 0, "phone": "Telephone #:", "email": "" },
+  { "name": "",                           "department": "Art",         "role": "PDA",                 "call_offset_mins": 0, "phone": "", "email": "" },
+  { "name": "Kennedy Shields",            "department": "Costume/HMU", "role": "Costumes/MUA",        "call_offset_mins": 0, "phone": "Telephone #:", "email": "kennedy.shields@eicar.fr" },
+  { "name": "Komali Chavali",             "department": "Costume/HMU", "role": "Costumes/MUA",        "call_offset_mins": 0, "phone": "Telephone #:", "email": "komali.chavali@eicar.fr" }
+]

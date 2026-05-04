@@ -1,0 +1,49 @@
+{
+  "title": "Cage of Nostalgia",
+  "company": "EICAR – The International Film & Television School",
+  "director": "Daniel Rivline",
+  "first_ad": "Lev",
+  "second_ad": "",
+  "production_manager": "Soizic",
+  "pa": "Nicholas",
+  "continuity": "",
+  "producer": "Soizic",
+  "coordinator": "",
+  "hospital": "CCAA – 7 Cr des Roches Local N°2, 77186 Noisiel",
+  "start_date": "2026-05-04",
+  "total_shoot_days": 4,
+  "location_address": "12 Rue Faustin Besson, Gournay-sur-Marne, Île-de-France 93460, France",
+  "meetup_group1": "EICAR – 1 All. Alain Leprest, 94200 Ivry-sur-Seine (key crew, 08:00)",
+  "meetup_group2": "Chelles Gournay Train Station (all others, see daily call time)",
+  "transport_station_to_set_mins": 6,
+  "transport_trips": 2,
+  "general_crew_call": "08:00",
+  "rts": "09:00",
+  "shooting_hours": 10,
+  "emergency_contacts": {
+    "european_emergency": "112",
+    "fire": "18",
+    "ambulance_samu": "15",
+    "police": "17"
+  },
+  "eicar_staff": [
+    { "role": "Head Professor",       "name": "Sophie CADET",    "email": "sophie.cadet@eicar.me" },
+    { "role": "Head Professor",       "name": "John MCNULTY",    "email": "john.mcnulty@eicar.me" },
+    { "role": "Field Expert",         "name": "Virginia FIELD",  "email": "virginia.field@eicar.me" },
+    { "role": "Field Expert",         "name": "Martin COPELAND", "email": "martin.copeland@eicar.me" },
+    { "role": "Academic Coordinator", "name": "Szu-Ying CHEN",   "email": "szuying.chen@eicar.fr" },
+    { "role": "Academic Manager",     "name": "Lucien HILAIRE",  "email": "lucien.hilaire@eicar.fr" },
+    { "role": "Le Magasin",           "name": "",                "email": "lemagasin@eicar.me" }
+  ],
+  "general_notes": [
+    "Lunches may be staggered for efficiency.",
+    "DO NOT SMOKE ON THE SET / WATCH OUT FOR CIGARETTE BUTTS ON THE SHOOTING SET",
+    "NO OPEN-TOED SHOES ON THE SET, NO HIGH HEELS ON THE SET",
+    "DO NOT PLACE EQUIPMENT ON THE FLOOR OR AGAINST WALLS WITHOUT PROTECTION",
+    "DO NOT EAT, DRINK, OR SMOKE NEAR THE EQUIPMENT.",
+    "EVEN IF WE'RE RUNNING LATE, FOR EVERYONE'S SAFETY, DO NOT RUN.",
+    "DO NOT PUT GAFFER TAPE ON THE WALLS!",
+    "DO NOT EXCEED SPEED LIMITS ON THE ROAD!",
+    "EARLY WRAP: If your department has completed all assigned work for the day, you are permitted to leave earlier than the scheduled wrap time. Please inform the 1st AD before leaving."
+  ]
+}

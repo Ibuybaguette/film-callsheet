@@ -1,0 +1,19 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Generated output files (PDFs, DOCX, schedules) — not tracked
+films/*/output/
+films/*/backup/
+
+# Keep the project data structure but ignore TestFilm (sample only)
+films/TestFilm_2026-06-01/
+
+# Temp files
+_backup_tmp/
+*.tmp

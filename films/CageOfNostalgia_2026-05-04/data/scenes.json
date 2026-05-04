@@ -1,0 +1,250 @@
+[
+  {
+    "num": "1", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Ed wakes up in his bed – observes the room, presses alarm clock, glances at post-it and photo",
+    "pages": 0.5, "cast_ids": ["joe"], "special": "",
+    "set_name": "Bedroom",
+    "shots": [
+      { "shot_num": "SC1-1", "frame_type": "Master / Zoom", "lens": "24mm", "movement": "Tripod", "duration_mins": 15,
+        "action": "Ed sits up and presses on the alarm clock, he observes the room around him", "cast_ids": ["joe"] },
+      { "shot_num": "SC1-2", "frame_type": "MCU", "lens": "35/50mm", "movement": "Tripod", "duration_mins": 20,
+        "action": "From Ed's perspective: post-it note on chair reading 'turn on the lights on the way down'. He glances at small picture of young self in uniform.", "cast_ids": ["joe"] },
+      { "shot_num": "SC1-3", "frame_type": "Closeup from above", "lens": "50mm", "movement": "Handheld", "duration_mins": 15,
+        "action": "Ed opens his eyes waking up slowly", "cast_ids": ["joe"] }
+    ]
+  },
+  {
+    "num": "2", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Ed exits bedroom, walks through hallway of post-its, enters bathroom, takes pills",
+    "pages": 0.75, "cast_ids": ["joe"], "special": "",
+    "set_name": "Hallway / Bathroom",
+    "shots": [
+      { "shot_num": "SC2-1", "frame_type": "Medium-long", "lens": "24/35mm", "movement": "Tripod", "duration_mins": 30,
+        "action": "Ed exits his bedroom and goes downstairs through a hallway filled with many post-its on each corner", "cast_ids": ["joe"] },
+      { "shot_num": "SC2-2", "frame_type": "Medium", "lens": "24/35mm", "movement": "Tripod", "duration_mins": 30,
+        "action": "Ed enters the bathroom – camera placed next to mirror", "cast_ids": ["joe"] },
+      { "shot_num": "SC2-3", "frame_type": "Medium", "lens": "50mm", "movement": "Handheld", "duration_mins": 20,
+        "action": "Ed opens the cabinet, takes the pills and puts them back", "cast_ids": ["joe"] }
+    ]
+  },
+  {
+    "num": "3", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Ed reads note, reacts, microwave spills, notices picture, rushes to phone and dials",
+    "pages": 1.0, "cast_ids": ["joe"], "special": "Shots 6-7-8 may merge with shot 5 (DP note)",
+    "set_name": "Kitchen",
+    "shots": [
+      { "shot_num": "SC3-1", "frame_type": "Wideshot (sequence)", "lens": "35mm", "movement": "Tripod – kitchen table level", "duration_mins": 35,
+        "action": "Ed reads the note, reacts, takes food from fridge, puts in microwave, spills, notices picture. All in 1 shot.", "cast_ids": ["joe"] },
+      { "shot_num": "SC3-2", "frame_type": "Insert CU – OTS", "lens": "35mm", "movement": "Tripod/Handheld", "duration_mins": 15,
+        "action": "Close-up of the Note", "cast_ids": ["joe"] },
+      { "shot_num": "SC3-3", "frame_type": "Wideshot / high angle", "lens": "24mm", "movement": "Handheld tracking", "duration_mins": 30,
+        "action": "Ed rushes to the home phone, checks notes, dials and waits for answer", "cast_ids": ["joe"] }
+    ]
+  },
+  {
+    "num": "4", "int_ext": "EXT", "location": "park", "dn": "D",
+    "description": "Max checks phone, opens sports bag, undresses and cleans evidence (GHOST SHOT – may move to Day 4)",
+    "pages": 0.75, "cast_ids": ["matis"], "special": "Ghost Shot – can be moved to Day 4 if running late",
+    "set_name": "Park",
+    "shots": [
+      { "shot_num": "SC4-1", "frame_type": "INSERT", "lens": "", "movement": "Static / lower angle", "duration_mins": 20,
+        "action": "Max checks his phone", "cast_ids": ["matis"] },
+      { "shot_num": "SC4-2", "frame_type": "Over-the-top CU", "lens": "", "movement": "Static (sequence shot)", "duration_mins": 20,
+        "action": "An opened sports bag on the ground seen from Max's perspective", "cast_ids": ["matis"] },
+      { "shot_num": "SC4-3", "frame_type": "Medium", "lens": "", "movement": "Handheld (sequence shot)", "duration_mins": 20,
+        "action": "Max starts to undress and clean things and evidence", "cast_ids": ["matis"] }
+    ]
+  },
+  {
+    "num": "5", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Ed listens to doctor on phone, steps back, focus on family photo, then snaps into memory",
+    "pages": 0.375, "cast_ids": ["joe"], "special": "Focus switch: Ed → family photo → Ed",
+    "set_name": "Living Room",
+    "shots": [
+      { "shot_num": "SC5-1", "frame_type": "Wideshot (3-7B)", "lens": "", "movement": "Handheld tracking", "duration_mins": 15,
+        "action": "Ed is listening to his doctor speak on the phone, steps back taking space, focus switches to the family photo, then back on Ed – getting closer before he snaps into his memory", "cast_ids": ["joe"] }
+    ]
+  },
+  {
+    "num": "6", "int_ext": "EXT", "location": "eicar_exterior", "dn": "D",
+    "description": "Max arrives at the front door – Ed invites him in",
+    "pages": 0.5, "cast_ids": ["matis", "joe"], "special": "Merging shots – Max from car to house",
+    "set_name": "House Exterior",
+    "shots": [
+      { "shot_num": "SC6-1", "frame_type": "Medium", "lens": "35mm", "movement": "Lowish Handheld, small pan", "duration_mins": 15,
+        "action": "Max steps up to the door", "cast_ids": ["matis"] },
+      { "shot_num": "SC6-2", "frame_type": "OTS Medium (higher)", "lens": "50mm", "movement": "Handheld – static/breathing", "duration_mins": 15,
+        "action": "Ed proceeds to enter the house and invite Max inside", "cast_ids": ["joe", "matis"] },
+      { "shot_num": "SC6-3", "frame_type": "OTS Medium (lower)", "lens": "35mm", "movement": "Handheld – static/breathing", "duration_mins": 15,
+        "action": "Max looks around in suspicion. Doubles as closeup of Max reaching to door handle.", "cast_ids": ["matis"] }
+    ]
+  },
+  {
+    "num": "7", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Max sits down at the coffee table, takes off his coat",
+    "pages": 0.25, "cast_ids": ["matis"], "special": "",
+    "set_name": "Living Room",
+    "shots": [
+      { "shot_num": "SC7-1", "frame_type": "Medium long", "lens": "35mm", "movement": "Static – breathing, then lift and follow to exit", "duration_mins": 30,
+        "action": "Max sits down at the coffee table taking off his coat", "cast_ids": ["matis"] }
+    ]
+  },
+  {
+    "num": "8", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Max standing at kitchen table, adds tabs in the sandwich",
+    "pages": 0.25, "cast_ids": ["matis"], "special": "",
+    "set_name": "Kitchen",
+    "shots": [
+      { "shot_num": "SC8-1", "frame_type": "Closeup insert", "lens": "", "movement": "Static", "duration_mins": 20,
+        "action": "Max standing at the kitchen table, adds tabs in the sandwich", "cast_ids": ["matis"] }
+    ]
+  },
+  {
+    "num": "9", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Ed observes the room, stands up, notices Max digging outside through the window",
+    "pages": 0.5, "cast_ids": ["joe"], "special": "Focus change: Ed to sandwich",
+    "set_name": "Living Room",
+    "shots": [
+      { "shot_num": "SC9-1", "frame_type": "Wide shot (half-master)", "lens": "", "movement": "Static – focus change from Ed to sandwich", "duration_mins": 30,
+        "action": "Ed observes the room and stands up", "cast_ids": ["joe"] },
+      { "shot_num": "SC9-2", "frame_type": "Insert Medium", "lens": "", "movement": "Static", "duration_mins": 20,
+        "action": "POV – Ed noticing Max digging outside", "cast_ids": ["joe"] }
+    ]
+  },
+  {
+    "num": "10", "int_ext": "EXT", "location": "eicar_exterior", "dn": "D",
+    "description": "Max is digging in the garden – Ed exits the house and approaches, confrontation escalates",
+    "pages": 1.5, "cast_ids": ["joe", "matis"], "special": "Overhead hole POV insert",
+    "set_name": "Garden / Backyard",
+    "shots": [
+      { "shot_num": "SC10-1", "frame_type": "Wideshot", "lens": "", "movement": "Static then tracking towards Max", "duration_mins": 30,
+        "action": "Max is digging. In the background Ed exits the house and approaches him.", "cast_ids": ["joe", "matis"] },
+      { "shot_num": "SC10-2", "frame_type": "Medium / MCU", "lens": "", "movement": "Handheld + tracking", "duration_mins": 20,
+        "action": "Ed talking. When tension escalates Ed gets closer to Max, camera follows.", "cast_ids": ["joe", "matis"] },
+      { "shot_num": "SC10-3", "frame_type": "Medium / MCU", "lens": "", "movement": "Handheld + tracking", "duration_mins": 20,
+        "action": "Max talking. When Ed approaches to check his wound, the camera follows.", "cast_ids": ["matis", "joe"] },
+      { "shot_num": "SC10-4", "frame_type": "Insert – overhead CU", "lens": "", "movement": "Handheld", "duration_mins": 10,
+        "action": "POV of the hole", "cast_ids": ["joe", "matis"] }
+    ]
+  },
+  {
+    "num": "11", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Ed speaks to Max with his back, then turns – Mexican standoff. Max rushes to the door.",
+    "pages": 0.5, "cast_ids": ["joe", "matis"], "special": "",
+    "set_name": "Interior",
+    "shots": [
+      { "shot_num": "SC11-1", "frame_type": "Wideshot from the side", "lens": "", "movement": "Handheld", "duration_mins": 20,
+        "action": "Ed speaks to Max with his back then turns to him – Mexican standoff", "cast_ids": ["joe", "matis"] },
+      { "shot_num": "SC11-2", "frame_type": "Medium wide to close", "lens": "", "movement": "Handheld", "duration_mins": 20,
+        "action": "Max rushes to the door, approaches camera from far – it flies around as he bangs the door", "cast_ids": ["matis"] }
+    ]
+  },
+  {
+    "num": "12", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Ed at the phone calling the police",
+    "pages": 0.25, "cast_ids": ["joe"], "special": "",
+    "set_name": "Interior",
+    "shots": [
+      { "shot_num": "SC12-1", "frame_type": "Wide-ish closeup", "lens": "", "movement": "Handheld, flying", "duration_mins": 20,
+        "action": "Ed is at the phone calling the police", "cast_ids": ["joe"] }
+    ]
+  },
+  {
+    "num": "13", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Camera follows Max from a different angle – he finds a note (back)",
+    "pages": 0.25, "cast_ids": ["matis"], "special": "",
+    "set_name": "Interior",
+    "shots": [
+      { "shot_num": "SC13-1", "frame_type": "Medium wide", "lens": "", "movement": "Handheld, moving", "duration_mins": 20,
+        "action": "Camera follows Max from a different angle, tracks him when he finds a note – back", "cast_ids": ["matis"] }
+    ]
+  },
+  {
+    "num": "14", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Ed calls, glances at shirt then at photos – 3 shots in 1 sequence",
+    "pages": 0.25, "cast_ids": ["joe"], "special": "3 shots merged into 1 sequence",
+    "set_name": "Interior",
+    "shots": [
+      { "shot_num": "SC14-1", "frame_type": "Medium wide", "lens": "", "movement": "Handheld pan – camera goes from Ed to shirt to Ed to photos", "duration_mins": 20,
+        "action": "Ed calls, glances at shirt then at photos – 3 shots in 1 sequence", "cast_ids": ["joe"] }
+    ]
+  },
+  {
+    "num": "15", "int_ext": "EXT", "location": "eicar_exterior", "dn": "D",
+    "description": "Max runs next to the side of the house and stops, noticing something down",
+    "pages": 0.375, "cast_ids": ["matis"], "special": "Mix two shots: Max runs towards lines then follow line",
+    "set_name": "House Exterior (side)",
+    "shots": [
+      { "shot_num": "SC15-1", "frame_type": "Medium", "lens": "", "movement": "Handheld", "duration_mins": 30,
+        "action": "Max runs next to the side of the house, he stops noticing something down", "cast_ids": ["matis"] }
+    ]
+  },
+  {
+    "num": "16", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Master of entire scene from different angle – focused primarily on Max (confrontation in living room)",
+    "pages": 1.0, "cast_ids": ["matis", "joe"], "special": "Camera B for sequence shots",
+    "set_name": "Living Room",
+    "shots": [
+      { "shot_num": "SC16-1", "frame_type": "Wide plan sequence (master)", "lens": "", "movement": "Handheld", "duration_mins": 20,
+        "action": "Master of the entire scene but from a different angle, focused primarily on Max", "cast_ids": ["matis", "joe"] },
+      { "shot_num": "SC16-2", "frame_type": "Insert MCU", "lens": "", "movement": "Handheld", "duration_mins": 25,
+        "action": "Insert of Max grabbing the pillow – pan on the family picture", "cast_ids": ["matis"] },
+      { "shot_num": "SC16-3", "frame_type": "CU", "lens": "", "movement": "Handheld", "duration_mins": 20,
+        "action": "Closeup on Max rushing to the window", "cast_ids": ["matis"] },
+      { "shot_num": "SC16-4", "frame_type": "Medium long pan", "lens": "35mm", "movement": "Pan then static – follows Ed's path to the table, follows his hands putting tray down, then him sitting", "duration_mins": 20,
+        "action": "Reverse shot of Max sitting down, behind shoulder – Max is observing the room", "cast_ids": ["matis", "joe"] },
+      { "shot_num": "SC16-5", "frame_type": "Wide high shot", "lens": "14/20mm", "movement": "Static", "duration_mins": 15,
+        "action": "Max is thrown off his game", "cast_ids": ["matis"] }
+    ]
+  },
+  {
+    "num": "17", "int_ext": "INT", "location": "eicar_interior", "dn": "D",
+    "description": "Ed is comforted while Max is searched by police. Max is escorted out and addresses Ed.",
+    "pages": 0.75, "cast_ids": ["joe", "matis"], "special": "Max in foreground, Ed comforted in back",
+    "set_name": "Interior",
+    "shots": [
+      { "shot_num": "SC17-1", "frame_type": "Master wide", "lens": "", "movement": "Static", "duration_mins": 25,
+        "action": "Ed is being comforted while Max is searched – Max in foreground, Ed comforted in back", "cast_ids": ["joe", "matis"] },
+      { "shot_num": "SC17-2", "frame_type": "MCU", "lens": "", "movement": "Static", "duration_mins": 20,
+        "action": "Ed is looking at Max", "cast_ids": ["joe"] },
+      { "shot_num": "SC17-3", "frame_type": "MCU", "lens": "", "movement": "Static", "duration_mins": 20,
+        "action": "Max is escorted out, he addresses Ed", "cast_ids": ["matis"] }
+    ]
+  },
+  {
+    "num": "FB", "int_ext": "EXT", "location": "outdoor_flashback", "dn": "D",
+    "description": "FLASHBACK FULL SEQUENCE – Ed and kids at the river (Ed's memory): from car to shore, the panic, the epipen",
+    "pages": 2.0, "cast_ids": ["joe", "charles", "arthur"], "special": "Full outdoor flashback – confirm location before Day 4",
+    "set_name": "Outdoor / River / Car",
+    "shots": [
+      { "shot_num": "FB-1",  "frame_type": "Wide – back seat of car", "lens": "", "movement": "Handheld", "duration_mins": 25,
+        "action": "Opening of the flashback: Ed and Kids take their gear out – complete action until closing the trunk", "cast_ids": ["joe", "charles", "arthur"] },
+      { "shot_num": "FB-2",  "frame_type": "Medium wide (front)", "lens": "", "movement": "Handheld", "duration_mins": 20,
+        "action": "The group is walking towards the river", "cast_ids": ["joe", "charles", "arthur"] },
+      { "shot_num": "FB-3",  "frame_type": "Closeup", "lens": "", "movement": "Handheld", "duration_mins": 20,
+        "action": "Closeup on Max (young) walking", "cast_ids": ["charles"] },
+      { "shot_num": "FB-4",  "frame_type": "Wide-Medium", "lens": "", "movement": "Static", "duration_mins": 20,
+        "action": "Establishing shot: the group is assembling gear on the spot", "cast_ids": ["joe", "charles", "arthur"] },
+      { "shot_num": "FB-5",  "frame_type": "MCU", "lens": "", "movement": "Static", "duration_mins": 20,
+        "action": "Young Max – MCU reaction and dialogue", "cast_ids": ["charles"] },
+      { "shot_num": "FB-6",  "frame_type": "MCU", "lens": "", "movement": "Static", "duration_mins": 20,
+        "action": "Will – MCU reaction and dialogue", "cast_ids": ["arthur"] },
+      { "shot_num": "FB-7",  "frame_type": "Sequence shot", "lens": "", "movement": "Handheld", "duration_mins": 25,
+        "action": "Ed comes closer to the shore, checks the wind, camera makes a half turn around him showing where he looks, then when he hears the shout he glances past camera and escapes the frame", "cast_ids": ["joe"] },
+      { "shot_num": "FB-8",  "frame_type": "Medium wide (angle 1)", "lens": "", "movement": "Handheld", "duration_mins": 20,
+        "action": "The panic and rush start", "cast_ids": ["joe", "charles", "arthur"] },
+      { "shot_num": "FB-9",  "frame_type": "Wide – car trunk interior", "lens": "", "movement": "Handheld", "duration_mins": 20,
+        "action": "Ed opens the trunk and searches for the medicine there", "cast_ids": ["joe"] },
+      { "shot_num": "FB-10", "frame_type": "Medium tilt", "lens": "", "movement": "Static", "duration_mins": 20,
+        "action": "Ed arrives back to witness the scene", "cast_ids": ["joe"] },
+      { "shot_num": "FB-11", "frame_type": "Medium (breathing)", "lens": "", "movement": "Static", "duration_mins": 20,
+        "action": "Young Max looks at Ed in despair", "cast_ids": ["charles"] },
+      { "shot_num": "FB-12", "frame_type": "Medium pan", "lens": "", "movement": "Static", "duration_mins": 20,
+        "action": "Ed is comforting Young Max", "cast_ids": ["joe", "charles"] },
+      { "shot_num": "FB-13", "frame_type": "Medium sequence tilt", "lens": "", "movement": "Handheld", "duration_mins": 20,
+        "action": "Ed wanders and notices the pouch", "cast_ids": ["joe"] },
+      { "shot_num": "FB-14", "frame_type": "POV wide", "lens": "", "movement": "Static", "duration_mins": 15,
+        "action": "POV of the epipens on Ed", "cast_ids": ["joe"] }
+    ]
+  }
+]

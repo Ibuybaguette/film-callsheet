@@ -1,0 +1,42 @@
+[
+  {
+    "name": "shoot_location",
+    "address": "12 Rue Faustin Besson, Gournay-sur-Marne, Île-de-France 93460, France",
+    "parking": "On-site",
+    "basecamp": "On-site",
+    "maps_link": "https://maps.google.com/?q=12+Rue+Faustin+Besson+93460+Gournay-sur-Marne+France",
+    "notes": "Main shooting location. 9 min by car from Le Chénay Gagny station. 2 car trips needed."
+  },
+  {
+    "name": "meetup_eicar",
+    "address": "EICAR – 1 All. Alain Leprest, 94200 Ivry-sur-Seine, France",
+    "parking": "EICAR school parking",
+    "basecamp": "EICAR school",
+    "maps_link": "https://maps.google.com/?q=1+Allee+Alain+Leprest+94200+Ivry-sur-Seine+France",
+    "notes": "Meeting point for key crew (08:00). Equipment pickup before driving to shooting location."
+  },
+  {
+    "name": "meetup_station",
+    "address": "Gare Le Chénay Gagny, Chénay, France",
+    "parking": "Station parking",
+    "basecamp": "N/A",
+    "maps_link": "https://maps.google.com/?q=Gare+Le+Chenay+Gagny+France",
+    "notes": "Meeting point for all other crew and ALL CAST. 9 min drive to shooting location. 2 car trips required."
+  },
+  {
+    "name": "outdoor_flashback",
+    "address": "TBD – outdoor location for flashback sequence (park / riverbank)",
+    "parking": "TBD",
+    "basecamp": "TBD",
+    "maps_link": "",
+    "notes": "Full flashback sequence – EXT day. Confirm location with production before Day 4."
+  },
+  {
+    "name": "park",
+    "address": "TBD – local park near Gournay-sur-Marne",
+    "parking": "TBD",
+    "basecamp": "TBD",
+    "maps_link": "",
+    "notes": "Scene 4 only (Ghost Shot – may move to Day 4 if running late)"
+  }
+]
